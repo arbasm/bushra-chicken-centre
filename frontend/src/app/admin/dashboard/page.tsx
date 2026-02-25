@@ -12,7 +12,8 @@ import {
     TrendingUp,
     Clock,
     CheckCircle2,
-    RefreshCw
+    RefreshCw,
+    Trash2
 } from 'lucide-react';
 import ProductManager from '@/components/ProductManager';
 import axios from 'axios';
