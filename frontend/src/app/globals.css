@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  /* Custom colors */
+  --color-primary: #E11D48;
+  --color-primary-dark: #BE123C;
+  --color-primary-light: #FB7185;
+
+  --color-secondary: #F59E0B;
+  --color-secondary-dark: #D97706;
+
+  --color-accent: #111827;
+
+  /* Font families */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+
+  /* Map background/foreground to CSS variables if needed, 
+     or just let standard Tailwind v4 handle it. */
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+}
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 222.2 84% 4.9%;
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: 222.2 84% 4.9%;
+  --foreground: 210 40% 98%;
+}
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+
+  body {
+    @apply bg-white text-gray-900 antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+.glass-morphism {
+  @apply bg-white/70 backdrop-blur-md border border-white/20;
+}
+
+.btn-primary {
+  @apply px-6 py-3 bg-primary text-white rounded-xl font-semibold transition-all hover:bg-primary-dark active:scale-95 flex items-center justify-center gap-2;
+}
+
+.btn-secondary {
+  @apply px-6 py-3 bg-secondary text-white rounded-xl font-semibold transition-all hover:bg-secondary-dark active:scale-95 flex items-center justify-center gap-2;
+}
